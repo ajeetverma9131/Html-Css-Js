@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Option 2: Import via CSS */
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css");
+
+        div{
+            border: 3px solid red;
+            width: 140px;
+            margin-bottom: 20px;
+            border-radius: 20px;
+            background-color: yellow;
+            padding: 10px;
+            transition: 2s;
+
+        }
+        #ic{
+            color: red;
+            padding: 4px;
+        }
+        nav div:hover{
+            background-color: black;
+            color: white;
+            transition: 2s;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div>
+            <span id="ic" class="bi bi-bell "></span><span>Notification</span>
+        </div>
+        <div>
+            <span  id="ic" class="bi bi-alarm-fill"></span><span>Alerts</span>
+        </div>
+        <div>
+            <span  id="ic"  class="bi bi-youtube"></span><span>YouTube</span>
+        </div>
+    </nav>
+</body>
+</html>

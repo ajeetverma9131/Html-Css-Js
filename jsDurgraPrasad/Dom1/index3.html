@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+
+<input type="text" placeholder="Enter image url link" id="imgLink">
+
+<div class="main" style="border: 2px solid red; padding: 20px;"></div>
+
+<button onclick="addImage()">Add Image</button>
+<button onclick="addPara()">Add Paragraph</button>
+
+<script>
+    const mainDiv = document.getElementsByClassName("main")[0];
+    const imgLink = document.getElementById("imgLink");
+
+    function addPara() {
+        const para = document.createElement('p');
+        para.textContent = "Hello Ajeet Kaise ho";
+        mainDiv.appendChild(para);
+    }
+
+    function addImage() {
+        const image = document.createElement('img');
+        image.src = imgLink.value;
+        image.height = 200;
+        mainDiv.appendChild(image);
+    }
+</script>
+
+</body>
+</html>

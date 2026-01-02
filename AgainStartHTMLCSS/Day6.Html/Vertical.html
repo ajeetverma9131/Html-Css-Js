@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-In">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+    
+         nav div{
+            border:2px solid red ;
+            width: 150px;
+            background-color: tomato;
+            padding: 5px;
+            text-align: center;
+            color: white;
+            font-size: 16px;
+         }
+
+        @media  screen and (orientation: landscape) {
+            
+            nav{
+                display: flex;
+            }
+
+            nav div{
+                margin-right: 30px;
+            }
+
+            @media screen and (orientation: portrait) {
+
+                nav{
+                    display: block;
+                }
+
+                nav div{
+                    margin-bottom: 30px;
+                }
+                
+            }
+        }
+
+
+    </style>
+</head>
+<body>
+    <nav>
+        <div>Home</div>
+        <div>About</div>
+        <div>Contact</div>
+    </nav>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en-In">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout</title>
+    <style>
+        header,footer{
+            background-color: tomato;
+            color: white;
+            text-align: center;
+            padding: 5px;
+            margin: 10px;
+            border: 3px solid black;
+            border-radius: 5px;
+
+        }
+        section{
+            height:400px ;
+            display: grid;
+            grid-template-columns: 3fr 6fr 3fr;
+            margin-top: 20px;
+        }
+        figure{
+            width: 250px;
+            height: 250px;
+            border: red;
+            
+        }
+        aside{
+            border: 2px solid red;
+            height: 120px;
+            padding-left: 15px;
+            padding-top: 15px;
+        }
+        article{
+            background-color: red;
+            width: 200px;
+            color: white;
+            padding: 5px;
+            border: 2px solid red;
+            border-radius: 20px;
+        }
+        nav div{
+            background-color: tomato;
+            color: white;
+            padding: 10px;
+            margin-top:10px ;
+            width: 110px;
+            border-radius: 10px;
+            text-align: center;
+            margin-left: -10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        Amazon Shopping
+    </header>
+    <section>
+        <nav>
+            <menu>
+                <div>Home</div>
+                <div> <a href="image.html">Electronic</a></div>
+                <div>Footwear</div>
+                <div>Fashion</div>
+            </menu>
+        </nav>
+        <main>
+            <div>Shopping | Online</div>
+            <figure>
+                Images
+                <figcaption>Hello Images</figcaption>
+            </figure>
+            <article>
+                Sale-Ends On 02-02-2022
+            </article>
+            <div>Sale 15% off</div>
+            <dialog open="">
+                Hello?
+            </dialog>
+
+        </main>
+        <aside>
+            Adds
+        </aside>
+    </section>
+    <footer>
+        &copy;copyright 2022
+    </footer>
+</body>
+</html>

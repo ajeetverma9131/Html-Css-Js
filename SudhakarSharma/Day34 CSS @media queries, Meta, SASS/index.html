@@ -1,0 +1,44 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      li{
+        width: 130px;
+        padding: 10px;
+        font-size: 18px;
+        border: 1px solid red;
+        background-color: tomato;
+        color: white;
+      }
+      ul{
+        list-style: none;
+      }
+      @media screen and (orientation:portrait) and (max-width:500px){
+        li{
+            display: block;
+            margin-bottom: 20px;
+        }
+    }
+        @media screen and (orientation:landscape) and (min-width:501px){
+       
+        li{
+            display: inline;
+            margin-right: 20px;
+            width: 140px;
+        }
+      }
+    </style>
+</head>
+<body>
+ <ul>
+    <li>Home</li>
+    <li>About</li>
+    <li>Contact</li>
+ </ul>
+</body>
+</html>

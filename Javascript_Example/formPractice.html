@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="/node_modules/bootstrap/dist/css/bootstrap.css">
+
+  <script>
+    function RegisterUser() {
+      document.getElementById("outputContainer").style.display = "block";
+
+      document.getElementById("lblUserName").innerHTML = document.getElementById("UserName").value;
+      document.getElementById("lblPassword").innerHTML = document.getElementById("Password").value;
+      document.getElementById("lblDOB").innerHTML = document.getElementById("DOB").value;
+      document.getElementById("lblAge").innerHTML = document.getElementById("Age").value;
+      document.getElementById("lblEmail").innerHTML = document.getElementById("Email").value;
+      document.getElementById("lblWebsite").innerHTML = document.getElementById("Website").value;
+      document.getElementById("lblCity").innerHTML = document.getElementById("City").value;
+
+      var genders = document.getElementsByName("gender");
+      var selectedGender = "";
+      for (var gender of genders) {
+        if (gender.checked) {
+          selectedGender = gender.value;
+          break;
+        }
+      }
+      document.getElementById("lblGender").innerHTML = selectedGender;
+    }
+  </script>
+
+  <style>
+    dd, dt {
+      margin-bottom: 10px;
+    }
+
+    dd {
+      background-color: lemonchiffon;
+      padding-left: 10px;
+    }
+
+    dt {
+      background-color: lightcyan;
+      padding-left: 10px;
+    }
+  </style>
+</head>
+<body class="container mt-4">
+
+  <h2 class="mb-3">User Registration</h2>
+
+  <div class="row">
+    <div class="col-md-6">
+      <div class="mb-2">
+        <label class="form-label">User Name</label>
+        <input type="text" class="form-control" id="UserName">
+      </div>
+
+      <div class="mb-2">
+        <label class="form-label">Password</label>
+        <input type="password" class="form-control" id="Password">
+      </div>
+
+      <div class="mb-2">
+        <label class="form-label">Date of Birth</label>
+        <input type="date" class="form-control" id="DOB">
+      </div>
+
+      <div class="mb-2">
+        <label class="form-label">Age</label>
+        <input type="number" class="form-control" id="Age">
+      </div>
+
+      <div class="mb-2">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" id="Email">
+      </div>
+
+      <div class="mb-2">
+        <label class="form-label">Website</label>
+        <input type="url" class="form-control" id="Website">
+      </div>
+
+      <div class="mb-2">
+        <label class="form-label">City</label>
+        <select class="form-select" id="City">
+          <option value="Delhi">Delhi</option>
+          <option value="Mumbai">Mumbai</option>
+          <option value="Hyderabad">Hyderabad</option>
+          <option value="Chennai">Chennai</option>
+        </select>
+      </div>
+
+      <div class="mb-2">
+        <label class="form-label d-block">Gender</label>
+        <input type="radio" name="gender" value="Male" id="Male"> Male
+        <input type="radio" name="gender" value="Female" id="Female" class="ms-3"> Female
+        <input type="radio" name="gender" value="Other" id="Other" class="ms-3"> Other
+      </div>
+
+      <div class="mb-2">
+        <button class="btn btn-primary" onclick="RegisterUser()">Register</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-4" style="display: none;" id="outputContainer">
+    <h3>Registered User Details</h3>
+    <dl class="row w-75">
+      <dt class="col-4">User Name</dt>
+      <dd class="col-8" id="lblUserName"></dd>
+
+      <dt class="col-4">Password</dt>
+      <dd class="col-8" id="lblPassword"></dd>
+
+      <dt class="col-4">Date of Birth</dt>
+      <dd class="col-8" id="lblDOB"></dd>
+
+      <dt class="col-4">Age</dt>
+      <dd class="col-8" id="lblAge"></dd>
+
+      <dt class="col-4">Email</dt>
+      <dd class="col-8" id="lblEmail"></dd>
+
+      <dt class="col-4">Website</dt>
+      <dd class="col-8" id="lblWebsite"></dd>
+
+      <dt class="col-4">City</dt>
+      <dd class="col-8" id="lblCity"></dd>
+
+      <dt class="col-4">Gender</dt>
+      <dd class="col-8" id="lblGender"></dd>
+    </dl>
+  </div>
+
+</body>
+</html>

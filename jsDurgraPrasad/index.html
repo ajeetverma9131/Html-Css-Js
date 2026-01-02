@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        console.log("Hello Ajeet kaise ho");
+
+        var x = 10;
+        var x = 20;
+        var x = 30;
+        console.log("value of x = ",x)
+
+        let y = 10;
+         y = 30;
+         console.log("value of y",y)
+
+        const z = 10;
+       
+         console.log("value of z =",z)
+
+        //Q3.
+         let a = 30;
+         let b = 20;
+         console.log("value of a + b =",a+b)
+         console.log("value of a - b =",a-b)
+         console.log("value of a * b =",a*b)
+         console.log("value of a / b =",a/b)
+        //Q4. 
+let num = 100;
+let str = "JavaScript";
+let isActive = true;
+let nothing = null;
+let undef;
+
+ console.log(typeof num);
+ console.log(typeof str);
+ console.log(typeof isActive);
+ console.log(typeof nothing);
+ console.log(typeof undef);
+// Q5. write a js code to show implicit and explicit type casting
+// Implicit Type Casting (type coercion)
+let result1 = "5" + 2;   // string + number → string
+console.log(result1);    // "52"
+
+let result2 = "10" - 2;  // string - number → number
+console.log(result2);    // 8
+
+// Explicit Type Casting
+let strNum = "123";
+let num2 = Number(strNum);   // convert string → number
+console.log(num2, typeof num2);  // 123 number
+
+let n = 50;
+let strConv = String(n);    // convert number → string
+console.log(strConv, typeof strConv);  // "50" string
+
+
+let number = 123.4567;
+
+console.log(number.toFixed(2));     // "123.46" (2 decimal points)
+console.log(number.toPrecision(4)); // "123.5" (total digits = 4)
+console.log(number.toString());     // "123.4567" (string format)
+    </script>
+</body>
+</html>

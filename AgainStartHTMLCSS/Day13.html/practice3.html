@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ul{
+            list-style: none;
+        }
+        li{
+            margin-bottom: 30px;
+            
+        }
+        a{
+            text-decoration: none;
+            width: 150px;
+            background-color: antiquewhite;
+            padding: 10px;
+            border-radius: 10px;
+            display: inline-block;
+            text-align: center;
+            
+        }
+        .topics{
+            background-color: aquamarine;
+            margin-bottom: 10px;
+            border-radius: 10px;
+            padding-left: 10px;
+        }
+        .topics:target{
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <nav>
+            <ul>
+                <li><a href="#html">HTML</a></li>
+                <li><a href="#css">CSS</a></li>
+                <li><a href="#js">JS</a></li>
+            </ul>
+        </nav>
+        <main>
+            <div class="topics" id="html">
+                <h1>HTML</h1>
+            <p>It is a markup Language</p>
+            </div>
+            <div class="topics" id="css">
+                <h1>CSS</h1>
+            <p>Ii is used to design</p>
+            </div>
+            <div class="topics" id="js">
+                <h1>Javascript</h1>
+            <p>It is used to work with logics</p>
+            </div>
+        </main>
+    </section>
+</body>
+</html>

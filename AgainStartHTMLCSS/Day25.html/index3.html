@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en-In">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <style>
+    #User:read-only+span{
+        display: inline;
+    }
+    #User + span{
+        display: none;
+    }
+    #User:read-only{
+        background-color: lightgray;
+    }
+    #User:enabled{
+        background-color: yellow;
+    }
+    #User:disabled{
+        background-color: lightblue;
+    }
+    #User +span{
+        display: none;
+
+    }
+    #User:focus+span{
+        display: inline;
+    }
+   </style>
+</head>
+<body>
+    User Name:<input type="text" id="User" focus  value="Ajeet"><span>Name in block letters only</span>
+</body>
+</html>

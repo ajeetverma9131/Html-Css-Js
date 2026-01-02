@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function VerifyUserName()
+        {
+            var username = document.getElementById("UserName").value;
+            var password = document.getElementById("Password");
+            if(username==""){
+                password.disabled =true;
+            }
+            else{
+                password.disabled = false;
+            }
+        }
+        function VeryfyPassword(){
+            var password = document.getElementById("Password").value;
+            if(password == "admin")
+        {
+            document.getElementById("btnLogin").disabled = false;
+        }
+        else{
+            document.getElementById("btnLogin").disabled = true;
+
+        }
+        }
+    </script>
+</head>
+<body>
+    <fieldset>
+        <legend>Login</legend>
+        <dl>
+            <dt>User Name</dt>
+            <dd><input type="text" onblur="VerifyUserName()" id="UserName"></dd>
+            <dt>Password</dt>
+            <dd><input type="password" onblur="VeryfyPassword()" disabled id="Password"></dd>
+        </dl>
+        <button id="btnLogin" disabled>Login</button>
+    </fieldset>
+</body>
+</html>

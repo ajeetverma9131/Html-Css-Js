@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #UserName:valid+div{
+            display: none;
+        }
+        #UserName:invalid+div{
+            display: block;
+        }
+        #Mobile:valid+div{
+            display: none;
+        }
+        #Mobile:invalid+div{
+            display: block;
+        }
+        #Age:in-range{
+            
+            border: 1px solid green;
+
+        }
+        #Age:out-of-range{
+            border: 1px solid red;
+        }
+    </style>
+</head>
+<body><h2>Register</h2>
+    <dl>
+        <dt>User Name</dt>
+        <dd><input type="text" id="UserName" required>
+        <div style="color: red;">User Name Required</div></dd>
+        <dd>
+            <input type="text" name="" id="Mobile" pattern="\+91\d{10}">
+            <div style="color:red"> Mobile Required/Invalid:+91 and 10 digits required</div>
+        </dd>
+        <dt>Age</dt>
+        <dd>
+            <input type="number" min="15" max="30" id="Age">
+            <div style="color:red">Age 15 to 30 Only</div>
+        </dd>
+    </dl>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Card</title>
+    <style>
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 20px;
+            width: 300px;
+            border: 2px solid purple;
+            margin: 20px auto;
+        }
+
+        .card {
+            width: 100%;
+            border-radius: 20px;
+            overflow: hidden; /* ensures image corners are also rounded */
+        }
+
+        .card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 10px;
+            margin: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .f {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+        }
+
+        .f img {
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 10px;
+        }
+
+        h2 {
+            margin: 10px 0 5px;
+        }
+
+        .card-footer p {
+            margin: 0;
+            font-size: 0.8em;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <img src="/public/images/card3python.png" alt="Card Image">
+            <div class="card-header">
+                <button>Technology</button>
+            </div>
+            <div class="card-body">
+                <h2>What's New In 2022 Tech</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Similique unde architecto possimus sed quisquam, quae libero alias ipsum nisi atque nemo animi numquam sint! Labore autem optio id saepe nam.</p>
+            </div>
+            <div class="card-footer">
+                <div class="f">
+                    <img src="/public/images/pic1.jpg" alt="Author">
+                    <div>
+                        <strong>Jone Doe</strong>
+                        <p>2h ago</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

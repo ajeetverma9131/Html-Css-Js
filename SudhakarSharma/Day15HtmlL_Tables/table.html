@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables</title>
+    <style>
+        /* tr{
+            background-color: limegreen;
+
+        }
+        tbody tr:nth-child(odd)
+        {
+            background-color: aqua;
+
+        }
+        tbody tr:nth-child(even)
+        {
+            background-color: green;
+
+        } */
+    </style>
+</head>
+<body>
+    <table  width="500" border="1"  align="center"   frame="box"  cellspacing="10" cellpanding="10"  >
+        <caption>Product Details</caption>
+        <colgroup span="3"></colgroup>
+        <thead>
+            <tr>
+                <th width="200">Name</th>
+                <th>Price</th>
+                <th bgcolor="yellowgreen">Stock</th>
+                <th bgcolor="yellow">Preview</th>
+            </tr>
+        </thead>
+        <tbody >
+            <tr height="200">
+                <td>speaker</td>
+                <td>5600.45</td>
+                <td>Available</td>
+                <td>
+                    <img src="/public/images/speaker.jpeg" alt="" width="60" height="60">
+                </td>
+            </tr>
+            <tr>
+                <td>Neckband</td>
+                <td>6600.45</td>
+                <td>Available</td>
+                <td>
+                    <img src="/public/images/neckband1.jpeg" alt="" width="60" height="60">
+                </td>
+            </tr>
+            <tr>
+                <td>kurta</td>
+                <td>6600.45</td>
+                <td>Available</td>
+                <td>
+                    <img src="/public/images/kurta.jpeg" alt="" width="60" height="60">
+                </td>
+            </tr>
+            <tr>
+                <td>Schoes</td>
+                <td>6600.45</td>
+                <td>Available</td>
+                <td>
+                    <img src="/public/images/shoes1.jpeg" alt="" width="60" height="60">
+                </td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&copy; Copyright 2022</td>
+                <td>&nbsp;</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

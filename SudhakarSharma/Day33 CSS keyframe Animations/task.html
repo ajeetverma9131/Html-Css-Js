@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Keyframe Animation</title>
+  <style>
+    body {
+  margin: 0;
+  height: 100vh;
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.container {
+  position: relative;
+  width: 300px;
+  height: 300px;
+}
+
+.welcome-text {
+  color: #fff;
+  font-size: 32px;
+  font-weight: bold;
+  text-align: center;
+  animation: zoomInOut 2s infinite;
+  z-index: 2;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.offer-text {
+  color: #f39c12;
+  font-size: 20px;
+  font-weight: bold;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform-origin: center;
+  animation: orbit 5s linear infinite;
+}
+
+/* Zoom In-Out animation for WELCOME */
+@keyframes zoomInOut {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.5);
+  }
+}
+
+/* Orbit animation for Offer 50% */
+@keyframes orbit {
+  0% {
+    transform: rotate(0deg) translateX(120px) rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg) translateX(120px) rotate(-360deg);
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="welcome-text">WELCOME</div>
+    <div class="offer-text">Offer 50%</div>
+  </div>
+</body>
+</html>

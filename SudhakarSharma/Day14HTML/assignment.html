@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment By Sir</title>
+    <style>
+        header ,footer{
+            background-color: black;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+        li{
+            background-color: black;
+            width: 120px;
+            color: white;
+            margin-bottom: 10px;
+            border: 2px solid red;
+            border-radius: 10px;
+            text-align: center;
+            transition: 2s;
+           
+            
+            
+        }
+        li:hover{
+            background-color: yellowgreen;
+            transition: 2s;
+
+        }
+        li a:hover{
+            
+            color: red;
+            transition: 2s;
+        }
+        iframe{
+            width: 100%;
+            height: 500px;
+            border: none;
+        }
+       
+        li a{
+            color: white;
+            text-decoration: none;
+            cursor: pointer;
+            transition: 2s;
+        }
+       section{
+        
+        display: grid;
+        grid-template-columns: 3fr 9fr;
+        min-height: 555px;
+       }
+       section main{
+        margin-left:-40px;
+       }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>Amazon Shopping </header>
+            <section>
+                <main>
+                    <ul>
+                        <li> <a href="home.html" target="firstframe">Home</a></li>
+                        <li><a href="electronic.html" target="firstframe">Electroincs</a></li>
+                        <li><a href="footwear.html" target="firstframe">footwear</a></li>
+                        <li><a href="fashion.html" target="firstframe">Fashion</a></li>
+                        
+                    </ul>
+                </main>
+                <iframe name="firstframe"></iframe>
+            </section>
+            <footer>@copy copyright 2022</footer>
+        
+    </div>
+</body>
+</html>

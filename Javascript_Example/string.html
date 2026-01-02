@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function VeryfiUserName(){
+             var userName = document.getElementById("UserName").value;
+             var userError = document.getElementById("UserError");
+             var firstcharCode =   userName.charCodeAt(0)
+             if(firstcharCode>=65 && firstcharCode<=90)
+             {
+                userError.innerHTML = " ";
+             }
+             else{
+                userError.innerHTML = "Name must start with Uppercase Letter".fontcolor("red")
+             }
+              
+
+        }
+    </script>
+</head>
+<body>
+    User Name:
+    <input type="text" onblur="VeryfiUserName()" id="UserName">
+    <div id="UserError"></div>
+</body>
+</html>

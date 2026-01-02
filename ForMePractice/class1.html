@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Html</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        header,footer{
+            background-color: tomato;
+            padding: 7px;
+            text-align: center;
+            font-weight: bold;
+            color:black;
+        }
+        section{
+            height: 570px;
+            display: grid;
+            grid-template-columns: 3fr 6fr 3fr;
+        }
+
+        .nav div a{
+            text-decoration: none;
+            color: white;
+            text-align: center;
+            padding-left: 10px;
+        }
+       nav{
+      
+        width: 120px;
+        height: 120px;
+       }
+       nav menu div{
+        margin-bottom: 15px;
+        background-color: black;
+        padding: 5px;
+        color: white;
+        margin-left: 10px;
+        margin-top: 5px;
+
+       }
+        
+        
+    </style>
+</head>
+<body>
+    
+<header>
+Online Amazon Shopping
+</header>
+<section>
+    <nav>
+        <menu class="nav">
+            <div><a href="#home">Home</a></div>
+            <div><a href="#electronics">Electronics</a></div>
+            <div><a href="#footwear">Footwear</a></div>
+            <div><a href="#fashion">Fashion</a></div>
+        </menu>
+    </nav>
+    <main>
+        <div>Shopping online</div>
+        <article>
+            Sale_Ends on 02-02-2022
+        </article>
+        <div>Sale 50% on Electnoics</div>
+        <div>
+            <h3 id="home">Home</h3>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Odio laudantium illum est! Doloremque dolorem, accusamus praesentium dolore ex quidem unde fugit, consectetur laborum suscipit numquam facilis error architecto cum non!
+        </div>
+                <div>
+                <h2 id="electronics"> Electronics</h2>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Recusandae commodi deserunt cum distinctio aperiam veniam et asperiores suscipit, quaerat itaque repellendus necessitatibus magnam, doloremque veritatis adipisci placeat corrupti, ducimus facilis possimus laboriosam? Non odit mollitia corporis maxime tempora ea officia atque eum nisi ducimus, vitae, dicta architecto sed, officiis in?</p>
+          
+            </div>
+            <div>
+                <h3>Footwwar</h3>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptates, explicabo ipsam perferendis error blanditiis distinctio officiis impedit illum inventore, cupiditate qui ut molestiae corrupti? Accusamus doloribus soluta molestiae inventore labore?</p>
+        </div>
+        
+        
+    </main>
+    <aside>
+        <img src="/public/images/bag3.jpeg" alt="" width="200px" height="200px">
+    </aside>
+</section>
+<footer>
+&copy; copy right 2022
+</footer>
+</body>
+</html>

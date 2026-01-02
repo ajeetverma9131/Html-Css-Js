@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <input type="text" id="txt">
+    <button id="btn">Change Text</button>
+    <p id="show"></p>
+    <script>
+
+        document.getElementById('btn').addEventListener("click",function(){
+           let value = document.getElementById('txt').value;
+            let clr =document.getElementById('show').innerHTML="You typed:" + value;
+            clr.style.color="red";
+        });
+         </script> -->
+   
+     <!-- <h2 id="count">0</h2>
+        <button id="inc">+</button>
+        <button id="dec">-</button>
+        <script>
+            let count = 0;
+            document.getElementById('inc').addEventListener("click",()=>{
+                count++;
+            document.getElementById('count').innerHTML = count;
+            })
+              document.getElementById('dec').addEventListener("click",()=>{
+                count--;
+            document.getElementById('count').innerHTML = count;
+            })
+        </script> -->
+
+        <!-- <input type="password" id="pwd">
+        <input type="checkbox" id="chk">
+        <script>
+            let flag = true;
+            document.getElementById('chk').addEventListener("click",()=>{
+                document.getElementById('pwd').value
+                flag = false;
+            document.getElementById('ckk').addEventListener("click",()=>{
+                document.getElementById('pwd').value
+                flag=true
+            })
+            })
+
+            
+        </script> -->
+
+        <!-- <button id="btnr">Red</button>
+        <button id="btng">Green</button>
+        <button id="btnB">Blue</button>
+<script>
+  document.getElementById('btnr').addEventListener("click",()=>{
+    document.getElementsByTagName(body).style.color="red";
+ })   
+   document.getElementById('btng').addEventListener("click",()=>{
+    document.getElementsByTagName(body).style.color="green";
+ }) 
+   document.getElementById('btnB').addEventListener("click",()=>{
+ document.getElementsByTagName(body).style.color="blue";
+ }) 
+</script> -->
+
+
+<ul id="myList">
+    <li class="item">Apple</li>
+    <li class="item">Banana</li>
+
+    <li class="item">Mango</li>
+
+</ul>
+<script>
+    document.querySelectorAll(".item").forEach(li =>{
+        li.addEventListener("click",function(){
+            this.remove();
+        });
+    });
+</script>
+
+</body>
+</html>

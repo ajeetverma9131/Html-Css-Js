@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+     function CreateClick(){
+       var pic = document.createElement("img");
+       pic.width="100";
+       pic.height="100";
+       pic.border ="1";
+       pic.src = "/public/images/kurta.jpeg";
+       pic.style.marginTop="50px";
+       document.getElementById("container").appendChild(pic);
+     }
+    </script>
+</head>
+<body>
+
+    <div>
+        <button onclick="CreateClick()">Create Image</button>
+    </div>
+    <div id="container"></div>
+    
+</body>
+</html>

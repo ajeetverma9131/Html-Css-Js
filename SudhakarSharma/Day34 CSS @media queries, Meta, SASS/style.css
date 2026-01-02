@@ -1,0 +1,20 @@
+$shadow: 5px 5px 2px red;
+$border: 2px solid black;
+
+.container{
+        border: $border;
+        padding:10px;
+        box-shadow:$shadow;
+
+        h2{
+            text-align: center;
+            color: red;
+            background-color: yellow;
+            box-shadow: $shadow;
+        }
+        p{
+            color: blue;
+            border: $border;
+            padding:5px;
+        }
+}

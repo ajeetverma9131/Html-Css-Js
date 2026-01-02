@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       #user+span{
+        display: none;
+       }
+       #user:focus+span{
+        display: inline;
+
+       }
+     
+    </style>
+</head>
+<body>
+User Name : <input type="text" id="user" focus  ><span>Name in block letters only</span>
+</body>
+</html>

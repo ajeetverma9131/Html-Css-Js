@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        header,footer{
+            background-color: tomato;
+            text-align: center;
+            padding:5px;
+            font-weight: bold;
+            border-radius: 20px;
+            
+
+        }
+        section{
+            display:grid;
+            grid-template-columns: 4fr 4fr 4fr;
+            height: 590px;
+            margin: 10px;
+        }
+        figcaption{
+            font-weight: bold;
+            
+            padding-left: 80px;
+        }
+        nav menu div{
+            background-color: black;
+            color: white;
+            margin: 10px;
+            width: 150px;
+            text-align: center;
+            border-radius: 10px;
+            padding: 10px;
+            font-size: 20px;
+            transition: 4s;
+
+        
+        }
+        nav menu div:hover{
+            background-color:yellowgreen;
+            color:red;
+            transition: 4s;
+        }
+        aside{
+            border:2px solid red;
+            height: 120px;
+            padding:20px;
+        }
+        article{
+            background-color: red;
+            width: 200px;
+            color: white;
+            padding:5px;
+            padding-left: 16px;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>Amazon Shopping</header>
+    <section>
+        <nav>
+            <menu>
+                <div>Home</div>
+                <div>Electorincs</div>
+                <div>Fashion</div>
+            </menu>
+        </nav>
+        <main>
+            <div>Shopping Online</div>
+            <figure>
+                <img src="/public/images/shoes1.jpeg" alt="" width="200" height="200">
+                <figcaption>shoes</figcaption>
+            </figure>
+            <article>
+                sale Ends on 02-02-2022
+            </article>
+            <div>Sale 50% on Elelectronics</div>
+            <dialog>
+                Help?
+            </dialog>
+        </main>
+        <aside>
+            ads..
+        </aside>
+    </section>
+    <footer> &copy; copyright 2022</footer>
+</body>
+</html>

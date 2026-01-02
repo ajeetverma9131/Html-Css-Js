@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>string formatting</title>
+   <link rel="stylesheet" href="/node_modules/bootstrap/dist/css/bootstrap.css">
+   <style>
+      .invalid-style{
+         border: 1px solid red;;
+         box-shadow: 2px 2px 2px red;
+      }
+      .valid-style{
+         border: 1px solid green;
+         box-shadow: 2px 2px 2px green;
+      }
+   </style>
+</head>
+<body class="container-fluid">
+   <script>
+     function VerifyUser()
+     {
+      var userName = document.getElementById("UserName").value;
+      var usererror = document.getElementById("UserError")
+      if(userName == ""){
+
+         usererror.innerHTML ="User Name Required"
+        usererror.className ="text-danger"  
+        document.getElementById("UserName").className= "invalid-style";
+          }
+     }
+     function VerifyName()
+     {
+      var userName = document.getElementById("UserName").value;
+      var usererror = document.getElementById("UserError")
+      if(userName !=""){
+
+         usererror.innerHTML ="User Verified"
+         usererror.className ="text-success" 
+        document.getElementById("UserName").className= "valid-style";
+
+
+      }
+     }
+   </script>
+   <dl>
+      <dt>User Name</dt>
+      <dd><input onblur="VerifyName()" type="text" id="UserName"></dd>
+      <dd id="UserError"></dd>
+   </dl>
+   <button onclick="VerifyUser()">Register</button>
+</body>
+</html>

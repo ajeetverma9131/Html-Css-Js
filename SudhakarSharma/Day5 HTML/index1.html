@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        header,footer{
+            background-color: tomato;
+            color: white;
+            text-align: center;
+            padding: 5px;
+            border:3px solid black;
+            border-radius: 4px;
+        }
+        section{
+            height: 400px;
+            display: grid;
+            grid-template-columns: 4fr 7fr 1fr;
+            /* padding is used when border is there we don't have border now so when to use padding when there is an border so padding means the distance between the content and Border here you don't have border so padding is not the right option  padding is only for content and border */
+            margin-top: 20px;
+        }
+        figure{
+            height:200px ;
+            width: 100px;
+            border: 2px solid red;
+            padding: 10px;
+
+        }
+        aside{
+            border: 2px solid red;
+            height: 120px;
+            padding: 20px;
+        }
+        article{
+            background-color: red;
+            width: 200px;
+            color: white;
+            padding: 5px;
+            border: 2px solid red;
+            border-radius: 20px;
+            margin: 10px;
+        }
+
+        nav div{
+            background-color: tomato;
+            color: white;
+            padding: 10px;
+            margin-top: 10px;
+            width: 150px;
+            border-radius: 20px;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        Amazon Shopping
+    </header>
+    <section>
+        <nav>
+                <menu>
+                    <div>Home</div>
+                    <div>Electroincs</div>
+                    <div>Footwear</div>
+                    <div>Fashion</div>
+                </menu>
+        </nav>
+        <main>
+                <div> Shopping |online</div>
+                <figure>
+                    Image
+                    <figcaption>Samsung TV</figcaption>
+                </figure>
+                <article>
+                    Sale-ends on 02-02-2022
+                </article>
+                <div>Sale 50% on Electroincs</div>
+                <dialog open>
+                    Help?
+                </dialog>
+        </main>
+        <aside>
+            ads..
+        </aside>
+    </section>
+    <footer>
+        @copy; copyright 2022
+    </footer>
+</body>
+</html>

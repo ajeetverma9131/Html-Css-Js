@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MyShop - Product Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background-color: #232f3e;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 24px;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+    }
+
+    .container {
+      display: flex;
+      padding: 40px;
+      gap: 40px;
+      background-color: #f4f4f4;
+    }
+
+    .product-img img {
+      width: 300px;
+      border-radius: 10px;
+    }
+
+    .product-details {
+      max-width: 500px;
+    }
+
+    .product-details h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .product-details p {
+      margin: 10px 0;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .price {
+      color: green;
+      font-size: 22px;
+      font-weight: bold;
+      margin: 15px 0;
+    }
+
+    button {
+      padding: 10px 20px;
+      background-color: #ff9900;
+      color: white;
+      border: none;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    ul {
+      margin-top: 20px;
+      padding-left: 20px;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+
+    footer {
+      background-color: #232f3e;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>MyShop</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="product-img">
+      <img src="/public/images/shoes1.jpeg" alt="Product Image" />
+    </div>
+    <div class="product-details">
+      <h2>Smartphone XYZ</h2>
+      <p class="price">₹25,000</p>
+      <p>A high-performance smartphone with long battery life, stunning display, and fast processor.</p>
+      <button>Buy Now</button>
+
+      <ul>
+        <li>6.5" Full HD+ Display</li>
+        <li>5000 mAh Battery</li>
+        <li>128GB Storage, 6GB RAM</li>
+        <li>48MP Triple Camera</li>
+        <li>1-Year Warranty</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 MyShop. All rights reserved.
+  </footer>
+
+</body>
+</html>

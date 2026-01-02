@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .container {
+        display: flex;
+        flex-wrap: wrap; /* Ensures wrapping on smaller screens */
+        flex-direction: row; /* Cards will be side by side */
+        gap: 20px; /* Adds space between cards */
+        padding: 20px;
+    }
+    
+    .card {
+        width: 250px;
+        box-shadow: 3px 3px 3px gray;
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+        border-radius: 15px;
+        background: white;
+        overflow: hidden;
+    }
+
+    .card-image {
+        width: 100%;
+        height: 120px;
+    }
+
+    .card-header {
+        display: flex;
+        flex-direction: column;
+        margin-top: 15px;
+    }
+
+    h3 {
+        margin-top: 5px;
+        margin-bottom: 10px;
+    }
+
+    .card-body {
+        text-align: center;
+        margin-bottom: 20px;
+        padding: 0 10px;
+    }
+
+    .card-footer {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px;
+        font-size: 12px;
+        color: white;
+        font-weight: bold;
+    }
+
+    .red { background: #e60073; }
+    .orange { background: #e67e22; }
+    .green { background: #27ae60; }
+   </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Card 1 -->
+        <div class="card">
+            <img class="card-image" src="/public/images/card1practice.webp" alt="Card Image">
+            <div class="card-header">
+                <p style="color:#e60073">1 week ago</p>
+                <h3>Post One</h3>
+            </div>
+            <div class="card-body">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+            <div class="card-footer red">
+                <div><p>7 <sup>m</sup> <br>READ</p></div>
+                <div><p>7152 Views</p></div>
+                <div><p>21 COMMENTS</p></div>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <img class="card-image" src="/public/images/card1practice.webp" alt="Card Image">
+            <div class="card-header">
+                <p style="color:#e67e22">2 weeks ago</p>
+                <h3>Post Two</h3>
+            </div>
+            <div class="card-body">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+            <div class="card-footer orange">
+                <div><p>5 <sup>m</sup> <br>READ</p></div>
+                <div><p>5123 Views</p></div>
+                <div><p>15 COMMENTS</p></div>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <img class="card-image" src="/public/images/card1practice.webp" alt="Card Image">
+            <div class="card-header">
+                <p style="color:#27ae60">3 weeks ago</p>
+                <h3>Post Three</h3>
+            </div>
+            <div class="card-body">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+            <div class="card-footer green">
+                <div><p>8 <sup>m</sup> <br>READ</p></div>
+                <div><p>3123 Views</p></div>
+                <div><p>10 COMMENTS</p></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

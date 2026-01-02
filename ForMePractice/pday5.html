@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        header,footer{
+            background-color: tomato;
+            padding: 5px;
+            text-align: center;
+            
+        }
+        section{
+            display: grid;
+            grid-template-columns: 4fr 6fr 2fr;
+            height: 700px;
+        }
+        menu div {
+            border: 2px solid red;
+            width: 150px;
+            margin-bottom: 10px;
+            margin-left: 5px;
+            margin-top: 10px;
+            text-align: center;
+            background-color: tomato;
+            padding: 10px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>Amazon Shopping</header>
+    <section>
+        <nav>
+            <menu>
+                <div>Home</div>
+                <div>Electronics</div>
+                <div>Fashion</div>
+            </menu>
+        </nav>
+        <main>
+            <div>Shopping online</div>
+            <figure>
+                <img src="/public/images/shoes1.jpeg" width="200" height="200" alt="">
+                <figcaption>Shoes</figcaption>
+            </figure>
+            <article>
+                sale Ends on 02-02-9=2922
+            </article>
+            <div>Sale 50% on Electronics</div>
+            <dialog>
+                Help?
+            </dialog>
+        </main>
+        <aside>
+            ads..
+        </aside>
+    </section>
+    <footer> &copy;Copyright 2025</footer>
+</body>
+</html>

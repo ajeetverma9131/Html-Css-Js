@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header,footer{
+            background-color: black;
+            padding: 10px;
+            color: white;
+            text-align: center;
+            margin-left: -20px;
+        }
+        .container{
+            display: grid;
+            grid-template-columns: 3fr 9fr;
+        }
+       
+        ul{
+            list-style: none;
+            
+        }
+        
+       li a{
+            text-decoration: none;
+            margin-bottom: 10px;
+            color: white;
+            background-color: black;
+            display: inline-block;
+            width: 140px;
+            padding: 10px;
+            text-align: center;
+            border-radius: 10px;
+            margin-left: -30px;
+            
+        }
+        iframe{
+            width: 100%;
+            height: 500px;
+            border: none;
+           
+        }
+    </style>
+</head>
+<body>
+    <header>Online Shooping</header>
+    <div class="container">
+        <nav>
+            <ul>
+                <li><a href="electronic.html" target="home">electronic</a></li>
+                <li><a href="fashion.html" target="home">fashion</a></li>
+                <li><a href="footwear.html" target="home">footwear</a></li>
+                <li><a href="home.html" target="home">Home</a></li>
+            </ul>
+        </nav>
+       <main>
+          <iframe name="home"></iframe>
+
+       </main>
+    </div>
+    <footer>@copyright 2022</footer>
+</body>
+</html>

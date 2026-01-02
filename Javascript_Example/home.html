@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript">
+        
+        function bodyload(){
+           x = document.getElementsByName("pic");
+           alert("Total Number of name attribute:" +x.length)
+
+        }
+    </script>
+    <link rel="stylesheet" href="/node_modules/bootstrap/dist/css/bootstrap-grid.css">
+</head>
+<body class="container-fluid" onload="bodyload()">
+    <div>
+        <img src="" width="100" id="pic" name="pic" height="100" border="1" alt="">
+
+
+    </div>
+    <div>
+        <form action="" name="frmRegister">
+            <h2>Register</h2>
+            <input type="email">
+            <input type="button" name="pic" class="btn btn-primary" id="btnRegister">
+        </form>
+    </div>
+    <form action="" name="frmLogin">
+        <h2>Login</h2>
+        <input type="text">
+        <input type="button"   name ="pic" class="btn btn-primary" id="btnLogin">
+    </form>
+ 
+</body>
+</html>

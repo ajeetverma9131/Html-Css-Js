@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Post Cards</title>
+
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #e0c9a8;
+}
+
+.card-container {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    width: 280px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card h2 {
+    margin: 10px 0;
+}
+
+.card p {
+    padding: 0 15px;
+    font-size: 14px;
+    color: #444;
+}
+
+.date {
+    margin-top: 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    font-size: 12px;
+    color: white;
+    font-weight: bold;
+}
+
+.red { background: #e60073; }
+.orange { background: #e67e22; }
+.green { background: #27ae60; }
+
+    </style>
+</head>
+<body>
+
+    <div class="card-container">
+        
+        <!-- Card 1 -->
+        <div class="card">
+            <img src="mountains.jpg" alt="Mountains">
+            <p class="date red">4 days ago</p>
+            <h2>Post One</h2>
+            <p>Lorem ipsum dolor sit amet consectetur, Ducimus, repudiandae temporibus omnis illum maxime quod deserunt eligendi dolor</p>
+            <div class="card-footer red">
+                <span>4m READ</span>
+                <span>5123 VIEWS</span>
+                <span>32 COMMENTS</span>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <img src="desert.jpg" alt="Desert">
+            <p class="date orange">1 week ago</p>
+            <h2>Post Two</h2>
+            <p>Adipisicing elit. Ducimus, repudiandae corrupti amet temporibus omnis provident illum maxime quod.</p>
+            <div class="card-footer orange">
+                <span>7m READ</span>
+                <span>7152 VIEWS</span>
+                <span>21 COMMENTS</span>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <img src="forest.jpg" alt="Forest">
+            <p class="date green">3 week ago</p>
+            <h2>Post Three</h2>
+            <p>Repudiandae corrupti amet temporibus omnis provident illum maxime.</p>
+            <div class="card-footer green">
+                <span>5m READ</span>
+                <span>3021 VIEWS</span>
+                <span>15 COMMENTS</span>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

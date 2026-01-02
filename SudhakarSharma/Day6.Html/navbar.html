@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        nav div{
+            border: 2px solid red;
+            width: 150px;
+            margin-bottom: 20px;
+            padding:5px;
+            border-radius: 20px;
+            background-color: yellow;
+            font-size: 20px;
+            font-weight: bold;
+            transition: 2s;
+        }
+        #ic{
+            color: red;
+        }
+
+        nav div:hover
+        {
+            background-color: black;
+            color: white;
+            font-size: 20px;
+            transition: 2s;
+        }
+
+    </style>
+</head>
+<body>
+    <nav>
+        <div>
+            <span id="ic" class="bi bi-bell "></span><span>Notification</span>
+        </div>
+        <div>
+            <span  id="ic" class="bi bi-alarm-fill"></span><span>Alerts</span>
+        </div>
+        <div>
+            <span  id="ic"  class="bi bi-youtube"></span><span>YouTube</span>
+        </div>
+    </nav>
+</body>
+</html>

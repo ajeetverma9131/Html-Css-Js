@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .topics{
+            background-color:wheat;
+            padding: 10px;
+            margin-bottom: 20px;
+            color: black;
+        }
+        .topics:target{
+            background-color: black;
+            color:white
+        }
+        nav{
+            background-color: black;
+            padding: 10px;
+        
+        }
+        ul{
+            list-style: none;
+            ;
+        }
+        li{
+            display: inline-block;
+
+        }
+        a:hover{
+            color: red;
+
+        }
+        a{
+            color: white;
+            text-decoration: none;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#html">HTML</a></li>
+            <li><a href="#css">CSS</a></li>
+            <li><a href="#js">Javascript</a></li>
+        </ul>
+        </nav>
+        <div class="topics" id="html">
+            <h1>HTML</h1>
+            <p>It is a markup language</p>
+
+        </div>
+        <div  class="topics" id="css">
+            <h2>CSS</h2>
+            <p>It is used for designing</p>
+        </div>
+
+        <div  class="topics" id="js">
+            <h3>Javascript</h3>
+            <p>It is used for logic bulding</p>
+        </div>
+
+
+</body>
+</html>
